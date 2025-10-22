@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supprimer une catégorie - Omnes Immobilier</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Assurez-vous que ce lien est correct -->
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <img src="images/logo.png" alt="Logo Omnes Immobilier" id="logo">
+            <h1>Supprimer une catégorie de biens immobiliers</h1>
+        </header>
+        <section>
+            <form action="supprimer_categorie.php" method="post">
+                <label for="categorie_name">Nom de la catégorie à supprimer:</label>
+                <input type="text" id="categorie_name" name="categorie_name" required><br>
+
+                <input type="submit" value="Supprimer Catégorie">
+            </form>
+        </section>
+        <footer>
+            <p>© 2024 Omnes Immobilier. Tous droits réservés.</p>
+        </footer>
+    </div>
+</body>
+</html>
+    

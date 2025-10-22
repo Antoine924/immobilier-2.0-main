@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appartement à Louer - Omnes Immobilier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <img src="images/logo.png" alt="Logo Omnes Immobilier" id="logo">
+            <h1>Omnes Immobilier</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcourir.html">Tout Parcourir</a></li>
+                <li><a href="recherche.html">Recherche</a></li>
+                <li><a href="rendezvous.html">Rendez-vous</a></li>
+                <li><a href="compte.html">Votre Compte</a></li>
+            </ul>
+        </nav>
+        <section id="content">
+            <h2>Appartement à louer</h2>
+            <p>Explorez notre gamme d'appartements à louer, offrant des options variées allant des studios modernes aux spacieux appartements familiaux, situés dans des quartiers prisés et offrant toutes les commodités nécessaires pour un confort optimal.</p>
+            <!-- Propriété #1 -->
+            <div class="property-card">
+                <img src="images/photo1location.png" alt="Appartement Porte Maillot" style="width:100%; max-width:300px;">
+                <div class="property-description">
+                    <h4>#13 Appartement meublé 1000 euros/mois</h4>
+                    <p>Grand studio meublé 35m2 métro Porte d'Ivry Ligne 7. Proche du métro Porte d'Ivry Ligne 7 et de tous commerces. Au 19ème étage d'un immeuble avec ascenseur, un grand studio meublé de 35 m2 avec de très belles prestations.</p>
+                    <button onclick="location.href='rendezvous.php?category=Appartements à louer'">Prendre rendez-vous</button>
+                </div>
+            </div>
+            <section id="payment-form">
+                <p>Prix de l'appartement : <span id="prixBase">1000</span> euros/mois</p>
+                <p>Prix total avec frais d'agence (7%) : <span id="prixAvecFrais">1070</span> euros/mois</p>
+                <form onsubmit="return traiterPaiement()">
+                    <input type="text" id="nom" placeholder="Nom complet" required>
+                    <input type="text" id="adresse" placeholder="Adresse" required>
+                    <input type="text" id="carte" placeholder="Numéro de carte de crédit" required>
+                    <input type="text" id="expiration" placeholder="Date d'expiration MM/AA" required>
+                    <input type="text" id="cvc" placeholder="Code de sécurité" required>
+                    <button onclick="verifierAchat(1070, 'Grand studio meublé')">Acheter</button>
+                </form>
+            </section>
+            <!-- Propriété #2 -->
+            <div class="property-card">
+                <img src="images/photo2location.png" alt="Appartement Pasteur" style="width:100%; max-width:300px;">
+                <div class="property-description">
+                    <h4>#14 Appartement 1500 euros/mois</h4>
+                    <p>LOCATION d'un Appartement T3 (51 m²) avec 1 chambre et proche des commerces à PARIS 75015. - À LOUER à Paris (75015) : Superbe appartement T3 à louer dans un quartier dynamique et recherché de la capitale !</p>
+                    <button onclick="location.href='rendezvous.php?category=Appartements à louer'">Prendre rendez-vous</button>
+                </div>
+            </div>
+            <section id="payment-form">
+                <p>Prix de l'appartement : <span id="prixBase">1500</span> euros/mois</p>
+                <p>Prix total avec frais d'agence (7%) : <span id="prixAvecFrais">1605</span> euros/mois</p>
+                <form onsubmit="return traiterPaiement()">
+                    <input type="text" id="nom" placeholder="Nom complet" required>
+                    <input type="text" id="adresse" placeholder="Adresse" required>
+                    <input type="text" id="carte" placeholder="Numéro de carte de crédit" required>
+                    <input type="text" id="expiration" placeholder="Date d'expiration MM/AA" required>
+                    <input type="text" id="cvc" placeholder="Code de sécurité" required>
+                    <button onclick="verifierAchat(1605, 'Appartement Pasteur')">Acheter</button>
+                </form>
+            </section>
+            <!-- Propriété #3 -->
+            <div class="property-card">
+                <img src="images/photo3location.jpg" alt="Appartement aux Invalides" style="width:100%; max-width:300px;">
+                <div class="property-description">
+                    <h4>#15 F3 1450 euros/mois</h4>
+                    <p>Beau trois pièces quartier Invalides. Sentez-vous comme chez vous avec Blueground. Vous allez adorer ce 3 pièces meublé et magnifique situé Invalides avec sa décoration moderne, et son salon joli. Idéalement situé, tous les beaux endroits de Paris seront à votre portée !</p>
+                    <button onclick="location.href='rendezvous.php?category=Appartements à louer'">Prendre rendez-vous</button>
+                </div>
+            </div>
+            <section id="payment-form">
+                <p>Prix de l'appartement : <span id="prixBase">1450</span> euros/mois</p>
+                <p>Prix total avec frais d'agence (7%) : <span id="prixAvecFrais">1551</span> euros/mois</p>
+                <form onsubmit="return traiterPaiement()">
+                    <input type="text" id="nom" placeholder="Nom complet" required>
+                    <input type="text" id="adresse" placeholder="Adresse" required>
+                    <input type="text" id="carte" placeholder="Numéro de carte de crédit" required>
+                    <input type="text" id="expiration" placeholder="Date d'expiration MM/AA" required>
+                    <input type="text" id="cvc" placeholder="Code de sécurité" required>
+                    <button onclick="verifierAchat(1551, 'Appartement aux Invalides')">Acheter</button>
+                </form>
+            </section>
+            <div class="property-card">
+                <img src="images/photo4location.jpg" alt="Appartement Eugène Labiche" style="width:100%; max-width:300px;">
+                <div class="property-description">
+                    <h4>#16 Luxueux appartement 3000 euros/mois</h4>
+                    <p>Paris XVI- Appartement d'exception. Idéalement situé rue Eugène Labiche, dans un immeuble de standing avec ascenseur, cet appartement traversant d'une superficie de 290m² loi Carrez entièrement rénové par l'architecte Emma Sabban. Il se compose d'une galerie d'entrée qui dessert un vaste double séjour lumineux donnant sur un balcon filant, une salle à manger spacieuse. La cuisine est entièrement équipée et fonctionnelle.</p>
+                    <button onclick="location.href='rendezvous.php?category=Appartements%20à%20louer'">Prendre rendez-vous</button>
+                </div>
+                <section id="payment-form">
+                    <p>Prix de l'appartement : <span id="prixBase">3000</span> euros/mois</p>
+                    <p>Prix total avec frais d'agence (7%) : <span id="prixAvecFrais">3210</span> euros/mois</p>
+                    <form onsubmit="return traiterPaiement()">
+                        <input type="text" id="nom" placeholder="Nom complet" required>
+                        <input type="text" id="adresse" placeholder="Adresse" required>
+                        <input type="text" id="carte" placeholder="Numéro de carte de crédit" required>
+                        <input type="text" id="expiration" placeholder="Date d'expiration MM/AA" required>
+                        <input type="text" id="cvc" placeholder="Code de sécurité" required>
+                        <button onclick="verifierAchat(3210, 'Luxueux appartement')">Acheter</button>
+                    </form>
+                </section>
+        </section>
+        <footer>
+            <p>© 2024 Omnes Immobilier. Tous droits réservés.</p>
+        </footer>
+    </div>
+    <script src="scripts.js"></script>
+    <script src="verifierAchat.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajouter une catégorie - Omnes Immobilier</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Assurez-vous que ce lien est correct -->
+</head>
+<body>
+    <div id="wrapper">
+        <header>
+            <img src="images/logo.png" alt="Logo Omnes Immobilier" id="logo">
+            <h1>Ajouter une nouvelle catégorie de biens immobiliers</h1>
+        </header>
+        <section>
+            <form action="ajouter_categorie.php" method="post">
+                <label for="categorie_name">Nom de la catégorie:</label>
+                <input type="text" id="categorie_name" name="categorie_name" required><br>
+
+                <label for="description">Description de la catégorie:</label>
+                <textarea id="description" name="description" required></textarea><br>
+
+                <input type="submit" value="Ajouter Catégorie">
+            </form>
+        </section>
+        <footer>
+            <p>© 2024 Omnes Immobilier. Tous droits réservés.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
